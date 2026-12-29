@@ -1,0 +1,20 @@
+{
+  "package": {
+    "arm64_simulator": false,
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/7694e0c8926e43f9d25397650b1d029a21f57c3762e91000e1d3c2fb48ec6501/WindMillWangMaiAdapter.xcframework.zip",
+    "filename": "WindMillWangMaiAdapter.xcframework.zip",
+    "files": {
+      "Package.swift": "67c68f9efa54604cf5ffa18df904302aa3daffc3456139ea85924ddfb5469ae8",
+      "Sources/WangMaiAdapterSupport/Support.swift": "6646c75494728807224009c89bffc0472a7ac1edffafc5e2d5cd52c070dcd6c3"
+    },
+    "product": "WangMaiAdapter",
+    "repo": "WindMillWangMaiAdapter-RC-spm",
+    "sha256": "7694e0c8926e43f9d25397650b1d029a21f57c3762e91000e1d3c2fb48ec6501",
+    "tag": "5.12.3",
+    "url": "https://github.com/songgangqiang0619/WindMillWangMaiAdapter-RC-spm.git"
+  },
+  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "sdk_version": "5.12.1",
+  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
+  "status": "rc"
+}
