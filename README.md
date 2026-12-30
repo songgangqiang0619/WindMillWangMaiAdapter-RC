@@ -1,4 +1,4 @@
-# WindMillWangMaiAdapter-RC-spm
+# WindMillWangMaiAdapter-RC
 
 RC tag `5.12.3` · Product `WangMaiAdapter`.
 
