@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": false,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/7694e0c8926e43f9d25397650b1d029a21f57c3762e91000e1d3c2fb48ec6501/WindMillWangMaiAdapter.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/a942c86f1e1d73fba04b27b8bec7f647705b18a21bbec26761c4bcbf7df063d7/WindMillWangMaiAdapter.xcframework.zip",
     "filename": "WindMillWangMaiAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "67c68f9efa54604cf5ffa18df904302aa3daffc3456139ea85924ddfb5469ae8",
+      "Package.swift": "3b2c22118adaaed4ba313adb42571e2895d4e54c308aad9af96c586614b085fa",
       "Sources/WangMaiAdapterSupport/Support.swift": "6646c75494728807224009c89bffc0472a7ac1edffafc5e2d5cd52c070dcd6c3"
     },
     "product": "WangMaiAdapter",
-    "repo": "WindMillWangMaiAdapter-RC-spm",
-    "sha256": "7694e0c8926e43f9d25397650b1d029a21f57c3762e91000e1d3c2fb48ec6501",
-    "tag": "5.12.3",
-    "url": "https://github.com/songgangqiang0619/WindMillWangMaiAdapter-RC-spm.git"
+    "repo": "WindMillWangMaiAdapter-RC",
+    "sha256": "a942c86f1e1d73fba04b27b8bec7f647705b18a21bbec26761c4bcbf7df063d7",
+    "tag": "5.12.4",
+    "url": "https://github.com/songgangqiang0619/WindMillWangMaiAdapter-RC.git"
   },
-  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "plan_sha256": "85f5fa325bb011bb304cc11df35a8e2c17b67c583874c8e98a0daeb0af601ab1",
   "sdk_version": "5.12.1",
-  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
+  "source_commit": "03c1d2b9d6b4869e7c22c639b49d0db62e72f54f",
   "status": "rc"
 }
